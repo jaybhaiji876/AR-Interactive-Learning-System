@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 848409ee8ba454f42a5ddff137688a27, type: 3}
+  m_Name: MyFiveImages
+  m_EditorClassIdentifier: Unity.XR.ARSubsystems::UnityEngine.XR.ARSubsystems.XRReferenceImageLibrary
+  m_GuidLow: 5278521935861404645
+  m_GuidHigh: 3700562894487711917
+  m_DataStore:
+    m_Storage: []
+  m_Images:
+  - m_SerializedGuid:
+      m_GuidLow: 4889703227984794601
+      m_GuidHigh: 8705461304963382968
+    m_SerializedTextureGuid:
+      m_GuidLow: 4140196485309478413
+      m_GuidHigh: 10913478657453372921
+    m_Size: {x: 0.0715, y: 0.10079296}
+    m_SpecifySize: 1
+    m_Name: Image1
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5651997415180361118
+      m_GuidHigh: 2768137210194707903
+    m_SerializedTextureGuid:
+      m_GuidLow: 1631439945483012055
+      m_GuidHigh: 18250792240342795018
+    m_Size: {x: 0.0715, y: 0.053625003}
+    m_SpecifySize: 1
+    m_Name: Image2
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4939745172116953898
+      m_GuidHigh: 8510511000927341746
+    m_SerializedTextureGuid:
+      m_GuidLow: 15151335303567239801
+      m_GuidHigh: 10862325758118059498
+    m_Size: {x: 0.0715, y: 0.059345003}
+    m_SpecifySize: 1
+    m_Name: Image3
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 4874141371559690708
+      m_GuidHigh: 13498132748459639458
+    m_SerializedTextureGuid:
+      m_GuidLow: 10318959645356785986
+      m_GuidHigh: 9063143009039091115
+    m_Size: {x: 0.0715, y: 0.06514445}
+    m_SpecifySize: 1
+    m_Name: Image4
+    m_Texture: {fileID: 0}
+  - m_SerializedGuid:
+      m_GuidLow: 5219174654401409918
+      m_GuidHigh: 17723737758075430335
+    m_SerializedTextureGuid:
+      m_GuidLow: 6783692385426350839
+      m_GuidHigh: 1510724444010241240
+    m_Size: {x: 0.0715, y: 0.04764805}
+    m_SpecifySize: 1
+    m_Name: Image5
+    m_Texture: {fileID: 0}

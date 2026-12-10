@@ -1,0 +1,44 @@
+# Unity generated folders
+/Library/
+/Temp/
+/Obj/
+/obj/
+/Logs/
+/UserSettings/
+/Build/
+/Builds/
+/.utmp/
+/MemoryCaptures/
+/Recordings/
+
+# Android build-generated folders
+/*_BackUpThisFolder_ButDontShipItWithYourGame/
+/*_BurstDebugInformation_DoNotShip/
+
+# IDE files
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pdb
+*.mdb
+
+# Compiled applications
+*.apk
+*.aab
+*.unitypackage
+
+# Signing credentials
+*.keystore
+*.jks
+.env
+
+# System files
+.DS_Store
+Thumbs.db
+*.zip
+*.zip.meta
